@@ -1,0 +1,64 @@
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-15T09:52:39.078677300
+====================================
+Organizer: ashick
+Travellers: 2
+Season: Summer
+Duration: 2 days
+Starting Location: chennai
+Destination: ooty
+Transport: Train
+Route: Chennai -> Ooty
+Budget: Rs.70000.0
+Estimated Cost: Rs.10200.0
+====================================
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-15T09:54:01.419103700
+====================================
+Organizer: hari
+Travellers: 4
+Season: Summer
+Duration: 4 days
+Starting Location: chennai
+Destination: ooty
+Transport: Train
+Route: Chennai -> Ooty
+Budget: Rs.10000.0
+Estimated Cost: Rs.33200.0
+====================================
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-15T12:29:51.522305700
+====================================
+Organizer: XYZ
+Travellers: 2
+Season: Winter
+Duration: 5 days
+Starting Location: CHENNAI
+Destination: MANALI
+Transport: Bike
+Route: Chennai -> Bengaluru -> Manali
+Budget: Rs.5.0E7
+Estimated Cost: Rs.27200.0
+====================================
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-16T06:58:13.869677600
+====================================
+Organizer: Hari
+Travellers: 3
+Season: Winter
+Duration: 4 days
+Starting Location: chennai
+Destination: jaipur
+Transport: Train
+Route: Chennai -> Bengaluru -> Jaipur
+Budget: Rs.30000.0
+Estimated Cost: Rs.29100.0
+====================================

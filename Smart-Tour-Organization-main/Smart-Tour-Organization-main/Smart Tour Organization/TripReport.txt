@@ -1,0 +1,45 @@
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-09T10:57:30.916972100
+Organizer: hari
+Travellers: 6
+Season: Summer
+Duration: 5 days
+Starting Location: Chennai
+Destination: Kodaikanal
+Transport: Car
+Route: Chennai -> Kodaikanal
+Budget: Rs.50000.0
+Estimated Cost: Rs.58200.0
+====================================
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-09T11:00:25.250819
+Organizer: ashick
+Travellers: 4
+Season: Winter
+Duration: 3 days
+Starting Location: Chennai
+Destination: Coorg
+Transport: Bus
+Route: Chennai -> Ooty -> Coorg
+Budget: Rs.50000.0
+Estimated Cost: Rs.23600.0
+====================================
+
+====================================
+SMART TOUR ORGANIZER REPORT
+Date: 2026-12-09T14:28:45.034754800
+Organizer: hari
+Travellers: 9
+Season: Spring
+Duration: 4 days
+Starting Location: Chennai
+Destination: Manali
+Transport: Train
+Route: Chennai -> Bengaluru -> Manali
+Budget: Rs.700000.0
+Estimated Cost: Rs.106200.0
+====================================
